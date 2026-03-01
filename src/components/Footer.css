@@ -1,0 +1,84 @@
+/* ─── FOOTER ─── */
+.footer {
+    border-top: 1px solid var(--border);
+    padding: 28px 72px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    transition: border-color 0.4s ease;
+}
+
+.footer-top {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.footer-l {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.footer-r {
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--border);
+}
+
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+    width: 100%;
+}
+
+.footer-contact-label {
+    font-size: 9px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-family: 'DM Sans', sans-serif;
+    margin-bottom: 2px;
+}
+
+.footer-link {
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    color: var(--muted);
+    text-decoration: none;
+    transition: color 0.2s;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.footer-link:hover {
+    color: var(--accent);
+}
+
+.footer-sep {
+    color: var(--border);
+    font-size: 12px;
+}
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 900px) {
+    .footer {
+        padding: 24px 28px;
+    }
+
+    .footer-contact {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .footer-sep {
+        display: none;
+    }
+}

@@ -1,0 +1,53 @@
+/* ─── HEADER ─── */
+.header {
+    padding: 80px 72px 72px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    transition: border-color 0.4s ease;
+    animation: riseIn 0.7s ease both;
+    text-align: center;
+}
+
+.header-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 88px;
+    font-weight: 900;
+    letter-spacing: -4px;
+    line-height: 1;
+    color: var(--white);
+}
+
+.header-meta {
+    text-align: right;
+    padding-bottom: 8px;
+}
+
+.header-meta p {
+    font-size: 12px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--accent);
+    line-height: 2;
+    font-weight: 500;
+}
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 900px) {
+    .header {
+        padding: 48px 28px 40px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .header-title {
+        font-size: 56px;
+    }
+
+    .header-meta {
+        text-align: left;
+    }
+}
